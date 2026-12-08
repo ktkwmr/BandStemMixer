@@ -60,10 +60,6 @@ const EN = [
     q: "Can I publish the parts or a karaoke version I made?",
     a: "Only for songs whose rights you have, such as your own band's recordings. Publishing or sharing separated parts of someone else's song usually needs the permission of the rights holders.",
   },
-  {
-    q: "Can I use it offline?",
-    a: "After your first separation, the app, the AI model, and the separation engine are kept on your device, so it opens and separates without a connection. You can also add it to your home screen.",
-  },
 ];
 
 const JA = [
@@ -124,10 +120,6 @@ const JA = [
     q: "作ったパートやカラオケ音源を公開してもいいですか？",
     a: "自分たちのバンドの録音など、権利を持っている曲だけにしてください。他人の曲を分離したパートを公開・配布するには、ふつう権利者の許可が必要です。",
   },
-  {
-    q: "オフラインで使えますか？",
-    a: "一度分離すると、アプリ・AI モデル・分離のプログラムが端末に保存されるので、通信がなくても開いて分離できます。ホーム画面に追加することもできます。",
-  },
 ];
 
 const list = (items) => `<dl class="faq">\n${items.map((x) => `  <dt>${x.q}</dt>\n  <dd>${x.a}</dd>`).join("\n")}\n</dl>`;
@@ -140,7 +132,7 @@ export default {
     heading: "Frequently asked questions",
     nav: "FAQ",
     description:
-      "Answers to common questions about Band Stem Mixer: privacy, which parts it separates, supported files, how long it takes, the AI model download, iPhone, leftover sounds, key change, saving MP3 files, and offline use.",
+      "Answers to common questions about Band Stem Mixer: privacy, which parts it separates, supported files, how long it takes, the AI model download, iPhone, leftover sounds, key change, and saving MP3 files.",
     faq: EN,
     body: () => `<p class="lead">Short answers to common questions. For step-by-step instructions, see the <a href="../guide/">guide</a>.</p>\n${list(EN)}`,
   },
@@ -149,7 +141,7 @@ export default {
     heading: "よくある質問",
     nav: "よくある質問",
     description:
-      "Band Stem Mixer についてのよくある質問。プライバシー、分離するパート、開けるファイル、かかる時間、AI モデルのダウンロード、iPhone、残る音、キーの変更、MP3 の保存、オフライン。",
+      "Band Stem Mixer についてのよくある質問。プライバシー、分離するパート、開けるファイル、かかる時間、AI モデルのダウンロード、iPhone、残る音、キーの変更、MP3 の保存。",
     faq: JA,
     body: () => `<p class="lead">よくある質問への短い回答です。詳しい手順は<a href="../guide/">使い方ガイド</a>をご覧ください。</p>\n${list(JA)}`,
   },
