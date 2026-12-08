@@ -40,7 +40,7 @@ export default {
 <ul>
   <li><b>The AI model:</b> the model file (about 170 MB) downloaded the first time you separate a song, so it is not downloaded again.</li>
   <li><b>Mixer settings:</b> the level and mute of each part, the master volume, and whether the GPU is used.</li>
-  <li><b>App files:</b> the pages and files of this site and the ONNX Runtime library, so the app works offline.</li>
+  <li><b>App files:</b> the pages and files of this site and the ONNX Runtime library, so the app opens quickly.</li>
 </ul>
 <p>Your songs and the separated parts are not saved in the browser; they are gone when you close or reload the page. To delete the data above, use “Reset mixer” and ⚙ → “Delete the AI model” in the app, or clear this site's data (site data, cookies, and storage for ktkwmr.com) in your browser settings.</p>
 
@@ -120,7 +120,7 @@ export default {
 <ul>
   <li><b>AI モデル：</b>次から再びダウンロードしなくて済むよう、初めて分離したときにダウンロードしたモデルのファイル（約 170 MB）を保存します。</li>
   <li><b>ミキサーの設定：</b>各パートの音量とミュート、全体の音量、GPU を使うかどうか。</li>
-  <li><b>アプリのファイル：</b>オフラインでも使えるよう、本サイトのページやファイルと ONNX Runtime のライブラリを保存します。</li>
+  <li><b>アプリのファイル：</b>すぐに開けるよう、本サイトのページやファイルと ONNX Runtime のライブラリを保存します。</li>
 </ul>
 <p>曲・分離したパートはブラウザに保存しません。ページを閉じたり再読み込みしたりすると消えます。上のデータを消したいときは、アプリの「ミキサーを元に戻す」と ⚙ →「AI モデルを削除」を使うか、ブラウザの設定でこのサイト（ktkwmr.com）のデータ（サイトデータ・Cookie・ストレージ）を削除してください。</p>
 

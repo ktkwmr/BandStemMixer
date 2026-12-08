@@ -115,7 +115,7 @@ export default {
 <ul>
   <li>The AI model and the separation engine (so they are downloaded once).</li>
   <li>The mixer settings: each part's fader and mute, and the master volume.</li>
-  <li>The app itself, so it opens without a connection. You can add it to your home screen.</li>
+  <li>The app itself, so it opens quickly. You can add it to your home screen.</li>
 </ul>
 <p>Your song and the separated parts are not saved and are never uploaded. See the <a href="../privacy/">privacy policy</a>.</p>
 `,
@@ -229,7 +229,7 @@ export default {
 <ul>
   <li>AI モデルと分離のプログラム（ダウンロードは 1 回だけ）。</li>
   <li>ミキサーの設定（各パートの音量とミュート、全体の音量）。</li>
-  <li>アプリ本体（通信がなくても開けるように）。ホーム画面に追加できます。</li>
+  <li>アプリ本体（すぐに開けるように）。ホーム画面に追加できます。</li>
 </ul>
 <p>曲・分離したパートは保存せず、アップロードもしません。<a href="../privacy/">プライバシーポリシー</a>もご覧ください。</p>
 `,
