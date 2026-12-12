@@ -1,7 +1,7 @@
 {
-  "name": "Band Stem Mixer",
-  "short_name": "Stem Mixer",
-  "description": "Split a band song into 4 parts (vocals, drums, bass, other) and mix them in your browser. バンドの曲を4つのパートに分離してミックスするWebアプリ",
+  "name": "Stem Splitter",
+  "short_name": "Stem Splitter",
+  "description": "Split a song into 4 parts (vocals, drums, bass, other) and play along in your browser. 曲を4つのパートに分離して楽器の練習に使うWebアプリ",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

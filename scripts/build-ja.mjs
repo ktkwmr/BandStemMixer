@@ -32,11 +32,11 @@ const BASE_URL = "https://ktkwmr.com/bandstemmixer/";
 const JA_URL = BASE_URL + "ja/";
 
 // Japanese text for search results and social media shares
-const TITLE = "バンドの曲をボーカル・ドラム・ベース・その他に分離｜無料のAIパート分離ツール – Band Stem Mixer";
-const DESCRIPTION = "バンドの曲をAIでボーカル・ドラム・ベース・その他（ギター・鍵盤など）の4パートに分離する無料ツール。パートごとにミュート・ソロ・音量調整ができ、自分のパートを消したマイナスワン音源やカラオケ音源、耳コピに使えます。キーの変更も。各パートはMP3で保存。ブラウザの中で処理するので曲はアップロードしません。登録不要。";
-const OG_DESCRIPTION = "AIで曲をボーカル・ドラム・ベース・その他に分離し、パートごとにミュート・ソロして練習できます。無料・アップロードなし・登録不要。";
-const OG_IMAGE_ALT = "Band Stem Mixer：ボーカル・ベース・ドラム・その他の4本のフェーダー（ベースをミュート）";
-const LD_DESCRIPTION = "バンドの曲をAIで4パート（ボーカル・ドラム・ベース・その他）に端末の中で分離し、ミュート・ソロ・ミックスやMP3保存ができるWebアプリ。キーの変更もできる。";
+const TITLE = "ドラムレス・ベースレス・マイナスワン音源を作る｜楽器練習のための無料AIパート分離 – Stem Splitter";
+const DESCRIPTION = "曲をAIでボーカル・ドラム・ベース・その他（ギター・鍵盤など）の4パートに分離する、楽器を弾く人のための無料ツール。パートごとにミュート・ソロ・音量調整ができ、自分のパートを消したドラムレス・ベースレス・マイナスワン音源で一緒に弾いたり、耳コピしたりできます。キーの変更も。各パートはMP3で保存。ブラウザの中で処理するので曲はアップロードしません。登録不要。";
+const OG_DESCRIPTION = "AIで曲をボーカル・ドラム・ベース・その他に分離。自分のパートを消して一緒に弾いたり、ソロにして耳コピしたりできます。無料・アップロードなし・登録不要。";
+const OG_IMAGE_ALT = "Stem Splitter：ボーカル・ベース・ドラム・その他の4本のフェーダー（ベースをミュート）";
+const LD_DESCRIPTION = "曲をAIで4パート（ボーカル・ドラム・ベース・その他）に端末の中で分離し、楽器の練習用にミュート・ソロ・ミックスやMP3保存ができるWebアプリ。キーの変更もできる。";
 
 const escapeAttr = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const escapeText = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");

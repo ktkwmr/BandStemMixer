@@ -7,13 +7,13 @@ const FIRST_MB = MODEL_MB + ENGINE_MB.cpu;
 export default {
   slug: "guide",
   en: {
-    title: "How to Use Band Stem Mixer: Split a Song into Parts and Mix Them",
-    heading: "How to use Band Stem Mixer",
+    title: "How to Use Stem Splitter: Split a Song into Parts and Mix Them",
+    heading: "How to use Stem Splitter",
     nav: "How to use (guide)",
     description:
-      "Step-by-step guide to Band Stem Mixer: choose a song, separate it into vocals, drums, bass, and other with AI in your browser, mute, solo, and mix the parts, change the key, and save MP3 files.",
+      "Step-by-step guide to Stem Splitter: choose a song, separate it into vocals, drums, bass, and other with AI in your browser, mute, solo, and mix the parts, change the key, and save MP3 files.",
     body: () => `
-<p class="lead">Band Stem Mixer splits a song into four parts with AI — vocals, drums, bass, and other — and lets you mix them for practice. This guide walks through every part of the screen.</p>
+<p class="lead">Stem Splitter splits a song into four parts with AI — vocals, drums, bass, and other — and lets you mix them for practice. This guide walks through every part of the screen.</p>
 
 <nav class="toc" aria-label="Contents"><b>Contents</b><ol>
   <li><a href="#quick">Start in three steps</a></li>
@@ -92,7 +92,7 @@ export default {
 
 <h2 id="phone">On a phone or tablet</h2>
 <figure class="shot phone">
-  ${img("en", "phone", "Band Stem Mixer on a phone: the mixer with the play button and the position, the key control, and the parts, each with M, S, save, and a fader below the name.", { half: true })}
+  ${img("en", "phone", "Stem Splitter on a phone: the mixer with the play button and the position, the key control, and the parts, each with M, S, save, and a fader below the name.", { half: true })}
   <figcaption>On a narrow screen, each part's fader is under its name.</figcaption>
 </figure>
 <p>The mixer works the same on a phone. Separation needs a lot of memory, though: phones and tablets take longer, take songs up to ${MAX_MIN_LOW_MEM} minutes, and some cannot finish at all.</p>
@@ -121,13 +121,13 @@ export default {
 `,
   },
   ja: {
-    title: "Band Stem Mixer の使い方：曲をパートに分離してミックスする",
-    heading: "Band Stem Mixer の使い方",
+    title: "Stem Splitter の使い方：曲をパートに分離してミックスする",
+    heading: "Stem Splitter の使い方",
     nav: "使い方ガイド",
     description:
-      "Band Stem Mixer の使い方を画面写真つきで解説。曲を選んで AI でボーカル・ドラム・ベース・その他に分離し、パートごとにミュート・ソロ・音量を変え、キーを変えて、MP3 で保存するまで。",
+      "Stem Splitter の使い方を画面写真つきで解説。曲を選んで AI でボーカル・ドラム・ベース・その他に分離し、パートごとにミュート・ソロ・音量を変え、キーを変えて、MP3 で保存するまで。",
     body: () => `
-<p class="lead">Band Stem Mixer は、曲を AI でボーカル・ドラム・ベース・その他の 4 つのパートに分け、パートごとに音量を変えて練習できるアプリです。このガイドでは、画面の各部分を順に説明します。</p>
+<p class="lead">Stem Splitter は、曲を AI でボーカル・ドラム・ベース・その他の 4 つのパートに分け、パートごとに音量を変えて練習できるアプリです。このガイドでは、画面の各部分を順に説明します。</p>
 
 <nav class="toc" aria-label="目次"><b>目次</b><ol>
   <li><a href="#quick">3 ステップで始める</a></li>
@@ -206,7 +206,7 @@ export default {
 
 <h2 id="phone">スマホ・タブレットで使う</h2>
 <figure class="shot phone">
-  ${img("ja", "phone", "スマホでの Band Stem Mixer。再生ボタンと再生位置、キー、パートの行に M・S・保存ボタン、名前の下にフェーダー。", { half: true })}
+  ${img("ja", "phone", "スマホでの Stem Splitter。再生ボタンと再生位置、キー、パートの行に M・S・保存ボタン、名前の下にフェーダー。", { half: true })}
   <figcaption>幅の狭い画面では、各パートのフェーダーが名前の下に並びます。</figcaption>
 </figure>
 <p>ミキサーはスマホでも同じように使えます。ただし分離にはメモリをたくさん使うので、スマホ・タブレットでは時間がかかり、曲の長さは ${MAX_MIN_LOW_MEM} 分までで、端末によっては最後まで分離できません。</p>

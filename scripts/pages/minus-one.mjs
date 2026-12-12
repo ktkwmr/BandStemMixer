@@ -10,7 +10,7 @@ export default {
     description:
       "Remove the vocals, bass, or drums from a song with AI and play along with the rest of the band. How to make a minus-one backing track for each instrument, how to set the faders, and what to expect.",
     body: () => `
-<p class="lead">A “minus one” is a recording of a song with one part missing — yours. Playing along with it is the closest thing to rehearsing with the band when the band is not there. With Band Stem Mixer you can make one from a recording you already have.</p>
+<p class="lead">A “minus one” is a recording of a song with one part missing — yours. Playing along with it is the closest thing to rehearsing with the band when the band is not there. With Stem Splitter you can make one from a recording you already have.</p>
 
 <nav class="toc" aria-label="Contents"><b>Contents</b><ol>
   <li><a href="#why">Why practice with a minus-one track</a></li>
@@ -41,7 +41,7 @@ export default {
   <table class="text stack">
     <thead><tr><th scope="col">You play</th><th scope="col">Mute</th><th scope="col">Tips</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Vocals</th><td data-label="Mute:">Vocals</td><td data-label="Tips:">A karaoke track. Backing vocals and harmonies usually go with the vocals, so they disappear too. If the song is too high or low for you, move the key (all parts but the drums move).</td></tr>
+      <tr><th scope="row">Vocals</th><td data-label="Mute:">Vocals</td><td data-label="Tips:">A karaoke track. Backing vocals and harmonies usually go with the vocals, so they disappear too. If the song is too high or low for you, move the key (all parts but the drums move). To practice singing with your pitch on screen, use <a href="/karaoketrainer/">Karaoke Trainer</a>.</td></tr>
       <tr><th scope="row">Bass</th><td data-label="Mute:">Bass</td><td data-label="Tips:">Turn the drums up a little (110–120%) to lock in with the kick drum.</td></tr>
       <tr><th scope="row">Drums</th><td data-label="Mute:">Drums</td><td data-label="Tips:">Turn the bass up so you can follow the groove. Without a click, the band's tempo is now your job.</td></tr>
       <tr><th scope="row">Guitar or keys</th><td data-label="Mute:">Other</td><td data-label="Tips:">Guitar and keys are in the same part, so muting “Other” removes both. If the song has both, turn “Other” down to about 30% instead and play over it.</td></tr>
@@ -74,7 +74,7 @@ export default {
     description:
       "AI で曲からボーカル・ベース・ドラムなどを消して、バンドのほかのパートに合わせて練習する方法。楽器ごとのマイナスワン音源の作り方、フェーダーの設定、分離の限界まで。",
     body: () => `
-<p class="lead">マイナスワン（マイナスワン音源）は、曲から 1 つのパート、つまり自分のパートだけを抜いた音源です。バンドのメンバーがいないときに、いちばんリハーサルに近い練習ができます。Band Stem Mixer なら、手持ちの音源から作れます。</p>
+<p class="lead">マイナスワン（マイナスワン音源）は、曲から 1 つのパート、つまり自分のパートだけを抜いた音源です。バンドのメンバーがいないときに、いちばんリハーサルに近い練習ができます。Stem Splitter なら、手持ちの音源から作れます。</p>
 
 <nav class="toc" aria-label="目次"><b>目次</b><ol>
   <li><a href="#why">マイナスワンで練習する理由</a></li>
@@ -105,7 +105,7 @@ export default {
   <table class="text stack">
     <thead><tr><th scope="col">担当</th><th scope="col">ミュート</th><th scope="col">コツ</th></tr></thead>
     <tbody>
-      <tr><th scope="row">ボーカル</th><td data-label="ミュート：">ボーカル</td><td data-label="コツ：">カラオケ音源になります。コーラス・ハモリもふつうはボーカルに入るので、一緒に消えます。高さが合わないときはキーを動かします（ドラム以外が動きます）。</td></tr>
+      <tr><th scope="row">ボーカル</th><td data-label="ミュート：">ボーカル</td><td data-label="コツ：">カラオケ音源になります。コーラス・ハモリもふつうはボーカルに入るので、一緒に消えます。高さが合わないときはキーを動かします（ドラム以外が動きます）。自分の音程を画面で見ながら歌の練習をするなら <a href="/karaoketrainer/ja/">Karaoke Trainer</a> を使います。</td></tr>
       <tr><th scope="row">ベース</th><td data-label="ミュート：">ベース</td><td data-label="コツ：">ドラムを少し上げる（110〜120%）と、キックに合わせやすくなります。</td></tr>
       <tr><th scope="row">ドラム</th><td data-label="ミュート：">ドラム</td><td data-label="コツ：">ベースを上げるとグルーヴをつかみやすくなります。クリックがないので、テンポを保つのは自分の役目です。</td></tr>
       <tr><th scope="row">ギター・鍵盤</th><td data-label="ミュート：">その他</td><td data-label="コツ：">ギターと鍵盤は同じパートに入るので、「その他」をミュートすると両方消えます。両方入っている曲では、ミュートせずに 30% くらいに下げて、その上で弾くのも手です。</td></tr>

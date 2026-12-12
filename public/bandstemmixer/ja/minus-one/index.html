@@ -7,14 +7,14 @@
   <meta name="theme-color" content="#ffffff" />
   <link rel="icon" type="image/svg+xml" href="/bandstemmixer/icons/icon.svg" />
   <link rel="apple-touch-icon" href="/bandstemmixer/icons/apple-touch-icon.png" />
-  <title>マイナスワン音源の作り方：曲から自分のパートを消して練習する | Band Stem Mixer</title>
+  <title>マイナスワン音源の作り方：曲から自分のパートを消して練習する | Stem Splitter</title>
   <meta name="description" content="AI で曲からボーカル・ベース・ドラムなどを消して、バンドのほかのパートに合わせて練習する方法。楽器ごとのマイナスワン音源の作り方、フェーダーの設定、分離の限界まで。" />
   <link rel="canonical" href="https://ktkwmr.com/bandstemmixer/ja/minus-one/" />
   <link rel="alternate" hreflang="en" href="https://ktkwmr.com/bandstemmixer/minus-one/" />
   <link rel="alternate" hreflang="ja" href="https://ktkwmr.com/bandstemmixer/ja/minus-one/" />
   <link rel="alternate" hreflang="x-default" href="https://ktkwmr.com/bandstemmixer/minus-one/" />
   <meta property="og:type" content="article" />
-  <meta property="og:site_name" content="Band Stem Mixer" />
+  <meta property="og:site_name" content="Stem Splitter" />
   <meta property="og:title" content="マイナスワン音源の作り方：曲から自分のパートを消して練習する" />
   <meta property="og:description" content="AI で曲からボーカル・ベース・ドラムなどを消して、バンドのほかのパートに合わせて練習する方法。楽器ごとのマイナスワン音源の作り方、フェーダーの設定、分離の限界まで。" />
   <meta property="og:locale" content="ja_JP" />
@@ -46,7 +46,7 @@
     "image": "https://ktkwmr.com/bandstemmixer/og-image.png",
     "isPartOf": {
       "@type": "WebSite",
-      "name": "Band Stem Mixer",
+      "name": "Stem Splitter",
       "url": "https://ktkwmr.com/bandstemmixer/ja/"
     }
   }
@@ -174,7 +174,7 @@
 <body>
   <header class="site-head">
     <div class="inner">
-      <a class="brand" href="/bandstemmixer/ja/"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7"/><g stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none"><path d="M4.5 11.5v5M7.5 8.5v11"/><path d="M10.5 14C14 14 14.5 6.5 18.5 6.5H20M10.5 14C14 14 14.5 11.5 18.5 11.5H20M10.5 14C14 14 14.5 16.5 18.5 16.5H20M10.5 14C14 14 14.5 21.5 18.5 21.5H20"/></g><g fill="#fff"><circle cx="22.5" cy="6.5" r="2"/><circle cx="22.5" cy="11.5" r="2"/><circle cx="22.5" cy="16.5" r="2"/><circle cx="22.5" cy="21.5" r="2"/></g></svg><span>Band Stem Mixer</span></a>
+      <a class="brand" href="/bandstemmixer/ja/"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7"/><g stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none"><path d="M4.5 11.5v5M7.5 8.5v11"/><path d="M10.5 14C14 14 14.5 6.5 18.5 6.5H20M10.5 14C14 14 14.5 11.5 18.5 11.5H20M10.5 14C14 14 14.5 16.5 18.5 16.5H20M10.5 14C14 14 14.5 21.5 18.5 21.5H20"/></g><g fill="#fff"><circle cx="22.5" cy="6.5" r="2"/><circle cx="22.5" cy="11.5" r="2"/><circle cx="22.5" cy="16.5" r="2"/><circle cx="22.5" cy="21.5" r="2"/></g></svg><span>Stem Splitter</span></a>
       <nav class="head-links" aria-label="サイト">
         <a class="lang" href="/bandstemmixer/minus-one/" hreflang="en" lang="en">English</a>
         <a class="btn" href="/bandstemmixer/ja/">アプリを開く</a>
@@ -184,7 +184,7 @@
   <main>
     <article>
       <h1>自分のパートを消して練習する（マイナスワン音源の作り方）</h1>
-<p class="lead">マイナスワン（マイナスワン音源）は、曲から 1 つのパート、つまり自分のパートだけを抜いた音源です。バンドのメンバーがいないときに、いちばんリハーサルに近い練習ができます。Band Stem Mixer なら、手持ちの音源から作れます。</p>
+<p class="lead">マイナスワン（マイナスワン音源）は、曲から 1 つのパート、つまり自分のパートだけを抜いた音源です。バンドのメンバーがいないときに、いちばんリハーサルに近い練習ができます。Stem Splitter なら、手持ちの音源から作れます。</p>
 
 <nav class="toc" aria-label="目次"><b>目次</b><ol>
   <li><a href="#why">マイナスワンで練習する理由</a></li>
@@ -215,7 +215,7 @@
   <table class="text stack">
     <thead><tr><th scope="col">担当</th><th scope="col">ミュート</th><th scope="col">コツ</th></tr></thead>
     <tbody>
-      <tr><th scope="row">ボーカル</th><td data-label="ミュート：">ボーカル</td><td data-label="コツ：">カラオケ音源になります。コーラス・ハモリもふつうはボーカルに入るので、一緒に消えます。高さが合わないときはキーを動かします（ドラム以外が動きます）。</td></tr>
+      <tr><th scope="row">ボーカル</th><td data-label="ミュート：">ボーカル</td><td data-label="コツ：">カラオケ音源になります。コーラス・ハモリもふつうはボーカルに入るので、一緒に消えます。高さが合わないときはキーを動かします（ドラム以外が動きます）。自分の音程を画面で見ながら歌の練習をするなら <a href="/karaoketrainer/ja/">Karaoke Trainer</a> を使います。</td></tr>
       <tr><th scope="row">ベース</th><td data-label="ミュート：">ベース</td><td data-label="コツ：">ドラムを少し上げる（110〜120%）と、キックに合わせやすくなります。</td></tr>
       <tr><th scope="row">ドラム</th><td data-label="ミュート：">ドラム</td><td data-label="コツ：">ベースを上げるとグルーヴをつかみやすくなります。クリックがないので、テンポを保つのは自分の役目です。</td></tr>
       <tr><th scope="row">ギター・鍵盤</th><td data-label="ミュート：">その他</td><td data-label="コツ：">ギターと鍵盤は同じパートに入るので、「その他」をミュートすると両方消えます。両方入っている曲では、ミュートせずに 30% くらいに下げて、その上で弾くのも手です。</td></tr>
@@ -241,8 +241,8 @@
 <p>自分たちで録音した曲や、使う権利のある音源を使ってください。自分の練習のために分離することと、他人の曲の分離したパートやマイナスワン音源を公開・配布することは別で、後者にはふつう権利者の許可が必要です。音楽配信サービスの曲はアプリで開けません。</p>
     </article>
     <aside class="cta">
-      <h2>曲をパートに分離してバンド練習に</h2>
-      <p>ボーカル・ドラム・ベース・その他を AI でブラウザの中で分離し、パートごとにミュート・ソロできます。無料・アップロードなし・登録不要。</p>
+      <h2>曲をパートに分離して、一緒に弾く</h2>
+      <p>ボーカル・ドラム・ベース・その他を AI でブラウザの中で分離し、自分のパートを消して一緒に弾いたり、ソロにして耳コピしたりできます。無料・アップロードなし・登録不要。</p>
       <a class="btn" href="/bandstemmixer/ja/">アプリを開く</a>
     </aside>
   </main>
@@ -261,7 +261,7 @@
         </ul>
       </nav>
       <p class="meta">
-        <span>Band Stem Mixer · © 2026 ktkwmr</span>
+        <span>Stem Splitter · © 2026 ktkwmr</span>
         <a href="/bandstemmixer/ja/about/">運営者情報</a>
         <a href="/bandstemmixer/ja/privacy/">プライバシーポリシー</a>
         <a href="#" class="cookie-settings">Cookie の設定</a>

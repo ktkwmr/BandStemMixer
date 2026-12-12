@@ -10,7 +10,7 @@ export default {
     description:
       "Move a song up or down by up to an octave without changing its tempo — vocals, bass, and guitar/keys, but not the drums — to sing in your range, play with a song tuned down, or practice in your band's key.",
     body: () => `
-<p class="lead">Band Stem Mixer can move a separated song to another key, a semitone at a time, without changing its tempo. Because the song is already split into parts, the drums can stay exactly as they are while everything else moves.</p>
+<p class="lead">Stem Splitter can move a separated song to another key, a semitone at a time, without changing its tempo. Because the song is already split into parts, the drums can stay exactly as they are while everything else moves.</p>
 
 <nav class="toc" aria-label="Contents"><b>Contents</b><ol>
   <li><a href="#key">Changing the key</a></li>
@@ -32,7 +32,7 @@ export default {
   <table class="text stack">
     <thead><tr><th scope="col">You want to</th><th scope="col">Do this</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Sing a song that is too high or low</th><td data-label="Do this:">Move the key until the melody sits well in your voice, mute the vocals, and sing along. Save the mix as your karaoke track.</td></tr>
+      <tr><th scope="row">Sing a song that is too high or low</th><td data-label="Do this:">Move the key until the melody sits well in your voice, mute the vocals, and sing along. Save the mix as your karaoke track. To see your pitch as you sing, use <a href="/karaoketrainer/">Karaoke Trainer</a>.</td></tr>
       <tr><th scope="row">Play along with a song tuned a half step down</th><td data-label="Do this:">Press + once: the band is in standard tuning again, and you can play without retuning.</td></tr>
       <tr><th scope="row">Play a song in the key your band uses</th><td data-label="Do this:">Move it to that key and practice your part there.</td></tr>
     </tbody>
@@ -55,7 +55,7 @@ export default {
     description:
       "テンポを変えずに、曲のキーを 1 オクターブまで上げ下げする方法。ボーカル・ベース・ギター／鍵盤が動き、ドラムはそのまま。歌いやすい高さにする、半音下げチューニングの曲に合わせる、バンドのキーで練習する、などに。",
     body: () => `
-<p class="lead">Band Stem Mixer は、分離した曲のキーを、テンポを変えずに半音ずつ動かせます。曲がパートに分かれているので、ドラムはそのままで、ほかのパートだけを動かせます。</p>
+<p class="lead">Stem Splitter は、分離した曲のキーを、テンポを変えずに半音ずつ動かせます。曲がパートに分かれているので、ドラムはそのままで、ほかのパートだけを動かせます。</p>
 
 <nav class="toc" aria-label="目次"><b>目次</b><ol>
   <li><a href="#key">キーを変える</a></li>
@@ -77,7 +77,7 @@ export default {
   <table class="text stack">
     <thead><tr><th scope="col">やりたいこと</th><th scope="col">方法</th></tr></thead>
     <tbody>
-      <tr><th scope="row">高すぎる・低すぎる曲を歌う</th><td data-label="方法：">主旋律が歌いやすい高さになるまでキーを動かし、ボーカルをミュートして歌います。ミックスを保存すれば、自分用のカラオケ音源になります。</td></tr>
+      <tr><th scope="row">高すぎる・低すぎる曲を歌う</th><td data-label="方法：">主旋律が歌いやすい高さになるまでキーを動かし、ボーカルをミュートして歌います。ミックスを保存すれば、自分用のカラオケ音源になります。歌いながら自分の音程を見るなら <a href="/karaoketrainer/ja/">Karaoke Trainer</a> を使います。</td></tr>
       <tr><th scope="row">半音下げチューニングの曲に合わせて弾く</th><td data-label="方法：">＋を 1 回押すと、レギュラーチューニングのまま一緒に弾けます。</td></tr>
       <tr><th scope="row">バンドで演奏するキーで練習する</th><td data-label="方法：">そのキーまで動かして、自分のパートを練習します。</td></tr>
     </tbody>

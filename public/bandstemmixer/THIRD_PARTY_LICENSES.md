@@ -1,6 +1,6 @@
 # Third-Party Software Notices
 
-Band Stem Mixer
+Stem Splitter
 
 This application uses the following third-party software and AI model.
 The app's own code is in plain HTML, CSS, and JavaScript.

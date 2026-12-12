@@ -10,15 +10,15 @@ export default {
     title: "About This Site",
     heading: "About this site",
     nav: "About this site",
-    description: "Operator information for Band Stem Mixer: who runs the site, how to contact us, disclaimer, and copyright.",
+    description: "Operator information for Stem Splitter: who runs the site, how to contact us, disclaimer, and copyright.",
     body: () => `
 <div class="table-wrap">
   <table class="text stack">
     <tbody>
-      <tr><th scope="row">Site name</th><td>Band Stem Mixer</td></tr>
+      <tr><th scope="row">Site name</th><td>Stem Splitter</td></tr>
       <tr><th scope="row">URL</th><td><a href="/bandstemmixer/">https://ktkwmr.com/bandstemmixer/</a></td></tr>
       <tr><th scope="row">Operator</th><td>ktkwmr (individual developer)</td></tr>
-      <tr><th scope="row">What we offer</th><td>A free, non-commercial web app that separates a band song into 4 parts (vocals, drums, bass, and other) with AI on your device and mixes them for practice, with key change</td></tr>
+      <tr><th scope="row">What we offer</th><td>A free, non-commercial web app that separates a song into 4 parts (vocals, drums, bass, and other) with AI on your device and mixes them for instrument practice, with key change</td></tr>
       <tr><th scope="row">Contact</th><td><a href="${ISSUES}" rel="noopener">GitHub Issues</a></td></tr>
     </tbody>
   </table>
@@ -53,15 +53,15 @@ export default {
     title: "運営者情報",
     heading: "運営者情報",
     nav: "運営者情報",
-    description: "Band Stem Mixer の運営者情報。運営者、お問い合わせ先、免責事項、著作権について。",
+    description: "Stem Splitter の運営者情報。運営者、お問い合わせ先、免責事項、著作権について。",
     body: () => `
 <div class="table-wrap">
   <table class="text stack">
     <tbody>
-      <tr><th scope="row">サイト名</th><td>Band Stem Mixer</td></tr>
+      <tr><th scope="row">サイト名</th><td>Stem Splitter</td></tr>
       <tr><th scope="row">URL</th><td><a href="/bandstemmixer/ja/">https://ktkwmr.com/bandstemmixer/ja/</a></td></tr>
       <tr><th scope="row">運営者</th><td>ktkwmr（個人開発者）</td></tr>
-      <tr><th scope="row">内容</th><td>バンドの曲を AI で端末の中で 4 つのパート（ボーカル・ドラム・ベース・その他）に分離し、練習用にミックスできる、無料・非営利の Web アプリ（キーの変更つき）</td></tr>
+      <tr><th scope="row">内容</th><td>曲を AI で端末の中で 4 つのパート（ボーカル・ドラム・ベース・その他）に分離し、楽器の練習用にミックスできる、無料・非営利の Web アプリ（キーの変更つき）</td></tr>
       <tr><th scope="row">お問い合わせ</th><td><a href="${ISSUES}" rel="noopener">GitHub の Issues</a></td></tr>
     </tbody>
   </table>

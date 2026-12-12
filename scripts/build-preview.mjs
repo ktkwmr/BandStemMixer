@@ -15,7 +15,7 @@ import { dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const SLUG = "bandstemmixer";
-const NAME = "Band Stem Mixer";
+const NAME = "Stem Splitter";
 // Files the page fetches or starts with a relative URL
 const FILES = ["separator.js", "dsp.js", "mixer.js", "encoder.js", "THIRD_PARTY_LICENSES.md", "icons/icon.svg"];
 

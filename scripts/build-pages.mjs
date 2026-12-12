@@ -60,7 +60,7 @@ function jsonLdFor(lang, page) {
       url,
       inLanguage: lang,
       ...(page.modified ? { dateModified: page.modified } : {}),
-      isPartOf: { "@type": "WebSite", name: "Band Stem Mixer", url: ORIGIN + APP_PATH[lang] },
+      isPartOf: { "@type": "WebSite", name: "Stem Splitter", url: ORIGIN + APP_PATH[lang] },
     };
   }
   if (page.faq) {
@@ -88,7 +88,7 @@ function jsonLdFor(lang, page) {
     author,
     publisher: author,
     image: ORIGIN + "/bandstemmixer/og-image.png",
-    isPartOf: { "@type": "WebSite", name: "Band Stem Mixer", url: ORIGIN + APP_PATH[lang] },
+    isPartOf: { "@type": "WebSite", name: "Stem Splitter", url: ORIGIN + APP_PATH[lang] },
   };
 }
 

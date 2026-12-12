@@ -7,16 +7,16 @@
   <meta name="theme-color" content="#ffffff" />
   <link rel="icon" type="image/svg+xml" href="/bandstemmixer/icons/icon.svg" />
   <link rel="apple-touch-icon" href="/bandstemmixer/icons/apple-touch-icon.png" />
-  <title>How AI Music Source Separation Works (Demucs) — and Why It Is Not Perfect | Band Stem Mixer</title>
-  <meta name="description" content="How an AI model like Demucs splits a mixed song into vocals, drums, bass, and other: what it learns, why sounds leak between parts, why guitar and keys stay together, how Band Stem Mixer runs it in your browser, and how it changes the key." />
+  <title>How AI Music Source Separation Works (Demucs) — and Why It Is Not Perfect | Stem Splitter</title>
+  <meta name="description" content="How an AI model like Demucs splits a mixed song into vocals, drums, bass, and other: what it learns, why sounds leak between parts, why guitar and keys stay together, how Stem Splitter runs it in your browser, and how it changes the key." />
   <link rel="canonical" href="https://ktkwmr.com/bandstemmixer/how-it-works/" />
   <link rel="alternate" hreflang="en" href="https://ktkwmr.com/bandstemmixer/how-it-works/" />
   <link rel="alternate" hreflang="ja" href="https://ktkwmr.com/bandstemmixer/ja/how-it-works/" />
   <link rel="alternate" hreflang="x-default" href="https://ktkwmr.com/bandstemmixer/how-it-works/" />
   <meta property="og:type" content="article" />
-  <meta property="og:site_name" content="Band Stem Mixer" />
+  <meta property="og:site_name" content="Stem Splitter" />
   <meta property="og:title" content="How AI Music Source Separation Works (Demucs) — and Why It Is Not Perfect" />
-  <meta property="og:description" content="How an AI model like Demucs splits a mixed song into vocals, drums, bass, and other: what it learns, why sounds leak between parts, why guitar and keys stay together, how Band Stem Mixer runs it in your browser, and how it changes the key." />
+  <meta property="og:description" content="How an AI model like Demucs splits a mixed song into vocals, drums, bass, and other: what it learns, why sounds leak between parts, why guitar and keys stay together, how Stem Splitter runs it in your browser, and how it changes the key." />
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="ja_JP" />
   <meta property="og:url" content="https://ktkwmr.com/bandstemmixer/how-it-works/" />
@@ -29,7 +29,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "How AI music separation works, and why it is not perfect",
-    "description": "How an AI model like Demucs splits a mixed song into vocals, drums, bass, and other: what it learns, why sounds leak between parts, why guitar and keys stay together, how Band Stem Mixer runs it in your browser, and how it changes the key.",
+    "description": "How an AI model like Demucs splits a mixed song into vocals, drums, bass, and other: what it learns, why sounds leak between parts, why guitar and keys stay together, how Stem Splitter runs it in your browser, and how it changes the key.",
     "url": "https://ktkwmr.com/bandstemmixer/how-it-works/",
     "inLanguage": "en",
     "datePublished": "2026-10-28",
@@ -46,7 +46,7 @@
     "image": "https://ktkwmr.com/bandstemmixer/og-image.png",
     "isPartOf": {
       "@type": "WebSite",
-      "name": "Band Stem Mixer",
+      "name": "Stem Splitter",
       "url": "https://ktkwmr.com/bandstemmixer/"
     }
   }
@@ -174,7 +174,7 @@
 <body>
   <header class="site-head">
     <div class="inner">
-      <a class="brand" href="/bandstemmixer/"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7"/><g stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none"><path d="M4.5 11.5v5M7.5 8.5v11"/><path d="M10.5 14C14 14 14.5 6.5 18.5 6.5H20M10.5 14C14 14 14.5 11.5 18.5 11.5H20M10.5 14C14 14 14.5 16.5 18.5 16.5H20M10.5 14C14 14 14.5 21.5 18.5 21.5H20"/></g><g fill="#fff"><circle cx="22.5" cy="6.5" r="2"/><circle cx="22.5" cy="11.5" r="2"/><circle cx="22.5" cy="16.5" r="2"/><circle cx="22.5" cy="21.5" r="2"/></g></svg><span>Band Stem Mixer</span></a>
+      <a class="brand" href="/bandstemmixer/"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7"/><g stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none"><path d="M4.5 11.5v5M7.5 8.5v11"/><path d="M10.5 14C14 14 14.5 6.5 18.5 6.5H20M10.5 14C14 14 14.5 11.5 18.5 11.5H20M10.5 14C14 14 14.5 16.5 18.5 16.5H20M10.5 14C14 14 14.5 21.5 18.5 21.5H20"/></g><g fill="#fff"><circle cx="22.5" cy="6.5" r="2"/><circle cx="22.5" cy="11.5" r="2"/><circle cx="22.5" cy="16.5" r="2"/><circle cx="22.5" cy="21.5" r="2"/></g></svg><span>Stem Splitter</span></a>
       <nav class="head-links" aria-label="Site">
         <a class="lang" href="/bandstemmixer/ja/how-it-works/" hreflang="ja" lang="ja">日本語</a>
         <a class="btn" href="/bandstemmixer/">Open the app</a>
@@ -204,18 +204,18 @@
 <p>Because the model learned from examples, it does best on music like what it was trained on — mainly pop and rock with a typical band setup — and can be less sure with unusual instruments or sounds.</p>
 
 <h2 id="demucs">The model: Demucs (htdemucs)</h2>
-<p>Band Stem Mixer uses <b>Demucs</b>, a music separation model published by Meta AI researchers, in its <b>Hybrid Transformer</b> version (<code>htdemucs</code>, Rouard, Massa, and Défossez, ICASSP 2023):</p>
+<p>Stem Splitter uses <b>Demucs</b>, a music separation model published by Meta AI researchers, in its <b>Hybrid Transformer</b> version (<code>htdemucs</code>, Rouard, Massa, and Défossez, ICASSP 2023):</p>
 <ul>
   <li><b>Hybrid</b> – It looks at the sound in two ways at once: as a waveform (how the signal moves over time) and as a spectrogram (which frequencies are present at each moment). Each view is better at some sounds: sharp drum hits are clear in the waveform, held notes in the spectrogram.</li>
   <li><b>Transformer</b> – In its middle, a Transformer (the type of neural network used in many recent AI models) relates every moment of the section to every other, and the two views to each other.</li>
   <li><b>Training data</b> – According to the Demucs documentation, it was trained on the MUSDB HQ dataset plus 800 extra songs.</li>
   <li><b>Accuracy</b> – The documentation reports a signal-to-distortion ratio (SDR) of 9.00 dB on the MUSDB HQ test set. SDR measures how close the separated parts are to the real stems; it is a standard way to compare models, not a measure of how good it sounds to you.</li>
 </ul>
-<p>The trained model (its “weights”) is provided by Meta <b>for scientific purposes only</b> and is not covered by the MIT license of the Demucs code. This is why Band Stem Mixer is non-commercial, with no ads.</p>
+<p>The trained model (its “weights”) is provided by Meta <b>for scientific purposes only</b> and is not covered by the MIT license of the Demucs code. This is why Stem Splitter is non-commercial, with no ads.</p>
 
 <h2 id="parts">Why four parts, and why guitar and keys stay together</h2>
 <p>The four parts — vocals, drums, bass, and other — come from the datasets the model was trained on, which provide stems in those four groups. “Other” is everything else: guitars, keys, synths, strings, horns. The model never learned to tell those apart, so they come out together.</p>
-<p>Demucs also has an experimental six-part version that adds guitar and piano. Its own documentation says guitar quality seems okay but piano has a lot of bleeding and artifacts, and it needs more memory; it ran out of memory in a browser during our tests, so Band Stem Mixer uses the four-part model.</p>
+<p>Demucs also has an experimental six-part version that adds guitar and piano. Its own documentation says guitar quality seems okay but piano has a lot of bleeding and artifacts, and it needs more memory; it ran out of memory in a browser during our tests, so Stem Splitter uses the four-part model.</p>
 
 <h2 id="leak">Why sounds leak between parts</h2>
 <p>The model's output is its best estimate, so some sounds end up in the wrong part, or in two parts at once (called <b>bleeding</b>):</p>
@@ -228,7 +228,7 @@
 <p>For practice — muting your part or hearing a line clearly — this is rarely a problem. For tips, see <a href="../better-results/">how to get better separation</a>.</p>
 
 <h2 id="browser">How it runs in your browser</h2>
-<p>Usually a model like this runs on a server. Band Stem Mixer runs it on your own device, so your song is never uploaded:</p>
+<p>Usually a model like this runs on a server. Stem Splitter runs it on your own device, so your song is never uploaded:</p>
 <ul>
   <li>The browser downloads the model (about 172 MB, converted to the ONNX format) once and keeps it.</li>
   <li><b>ONNX Runtime Web</b> runs the model, on the graphics chip (GPU) through WebGPU when the browser supports it, otherwise on the processor (CPU).</li>
@@ -242,8 +242,8 @@
 <p>Finding the chords and making a harmony part from the vocals moved to our separate app <a href="/vocalharmonymaker/">Vocal Harmony Maker</a>.</p>
     </article>
     <aside class="cta">
-      <h2>Split a song into parts and practice with your band</h2>
-      <p>Separate vocals, drums, bass, and other with AI in your browser, then mute or solo each part. Free, no upload, no sign-up.</p>
+      <h2>Split a song into parts and play along</h2>
+      <p>Separate vocals, drums, bass, and other with AI in your browser, then mute your part to play along or solo a part to learn it. Free, no upload, no sign-up.</p>
       <a class="btn" href="/bandstemmixer/">Open the app</a>
     </aside>
   </main>
@@ -262,7 +262,7 @@
         </ul>
       </nav>
       <p class="meta">
-        <span>Band Stem Mixer · © 2026 ktkwmr</span>
+        <span>Stem Splitter · © 2026 ktkwmr</span>
         <a href="/bandstemmixer/about/">About this site</a>
         <a href="/bandstemmixer/privacy/">Privacy policy</a>
         <a href="#" class="cookie-settings">Cookie settings</a>

@@ -1,4 +1,4 @@
-# Band Stem Mixer
+# Stem Splitter（旧名 Band Stem Mixer）
 
 バンドの曲を AI（Demucs htdemucs、ONNX Runtime Web、STFT は dsp.js で demucs-web と同じ計算）でブラウザの中で 4 パート（ボーカル・ドラム・ベース・その他）に分離し、ミュート・ソロ・フェーダーでミックスして練習できる Web アプリ。ドラム以外のキーを ±12 半音変えられる（コードの推定とハモリは Vocal Harmony Maker に移した）。各パートとミックスは MP3 で保存できる。公開 URL: https://ktkwmr.com/bandstemmixer/ （日本語: /bandstemmixer/ja/）
 構成・開発・デプロイの詳細は README.md を参照。
@@ -19,6 +19,8 @@
   ドメイン直下（トップページ、`robots.txt`、ルートの `sitemap.xml`、ルートの 404）は `ktkwmr/ktkwmr.com`（Worker `ktkwmr-home`）にある。このアプリの sitemap は `/bandstemmixer/sitemap.xml`。
 
 ## ルール
+- **アプリ名は Stem Splitter**（2026-12-12 に Band Stem Mixer から変更。「バンド」で利用者を狭めていたため）。日本語では「Stem Splitter（AI パート分離ミキサー）」と書く。リポジトリ名・URL のスラッグ `bandstemmixer`・`localStorage` のキー・GA4 のイベント名（`bsm_`）は変えない。
+- **同じ作者の曲を分離するアプリと、対象を分ける**: 楽器を弾く人（4 パートを分ける、自分のパートを消して一緒に弾く、耳コピ、MP3 で保存）はこのアプリ。一人で歌の練習をする人は Karaoke Trainer（ktkwmr/KaraokeTrainer）、ハモリとコードは Vocal Harmony Maker、区間のループとテンポの変更は Loop Trainer。「ボーカルを消してカラオケ」は Karaoke Trainer へ案内し、このアプリでは主な使い方として書かない。
 - 手で編集するのはアプリ本体 `public/bandstemmixer/index.html`・`separator.js`・`dsp.js`・`mixer.js`・`encoder.js`・`keyshift.js`・`sw.js` と `scripts/`（と `public/_redirects`）。生成ファイル（`public/bandstemmixer/ja/index.html`、情報ページ `<slug>/` とその `ja/`、`public/bandstemmixer/sitemap.xml`）は編集せず、`node scripts/build-ja.mjs` と `node scripts/build-pages.mjs` で作り直す（`--check` で確認）。
 - 画面の文言は `index.html` の `I18N`（en / ja）に書き、要素には `data-i18n` / `data-i18n-html` / `data-i18n-attr` を付ける。JS で作る文言は `t()` を使う。子要素を持つ要素に `data-i18n` は付けない（`build-ja.mjs` が止まる）。
 - **非営利のまま運営する（広告・有料機能を付けない）。** Demucs のコードは MIT だが、学習済みの重みは MIT の対象外で、Meta は科学研究目的に限って提供している（facebookresearch/demucs#327）。収益化するなら、商用利用できる重みの分離モデルに替えるのが先。重みはリポジトリに入れない（ブラウザが Hugging Face から取得する）。

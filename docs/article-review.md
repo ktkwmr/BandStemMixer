@@ -15,6 +15,19 @@ PR を出すと Cloudflare のプレビュー URL ができるので、そこで
 | 6 | 権利 | 著作権のある歌詞・曲・画像を使っていないか（画面写真の曲は `scripts/guide-song.mjs` で作った架空の曲） |
 | 7 | スマホ | 390px 前後の幅で読みやすいか |
 
+## 今回（2026-12-12、アプリ名を Stem Splitter に変え、楽器を弾く人向けに）特に見てほしいところ
+
+「バンド」で利用者を狭めていたので、アプリ名を Band Stem Mixer から **Stem Splitter**（日本語の説明では「AI パート分離ミキサー」）に変えた。対象は「楽器を弾く人」（バンドに限らない）。歌の練習は Karaoke Trainer、ハモリは Vocal Harmony Maker へ案内する。URL（`/bandstemmixer/`）は変えていない。
+
+| # | 場所 | 確認してほしい点 |
+|---|---|---|
+| A | アプリのタイトル・説明（英日） | 英 “Make Drumless, Bassless & Play-Along Tracks – Free AI Stem Splitter for Musicians”、日「ドラムレス・ベースレス・マイナスワン音源を作る｜楽器練習のための無料AIパート分離 – Stem Splitter」。狙う検索語として自然か |
+| B | アプリの H1・紹介文 | 「楽器を弾く人のため」と書き、「ボーカルを消してカラオケ」を外して Karaoke Trainer の案内を足した |
+| C | 全記事 | 記事の題・本文・フッターのアプリ名が Stem Splitter に変わっている（例：「Stem Splitter の使い方」） |
+| D | minus-one・key-change | ボーカルを消す行に Karaoke Trainer へのリンクを足した |
+| E | 記事の下のアプリへの誘導・about | 「バンド練習に」→「一緒に弾く」、「バンドの曲を」→「曲を」 |
+| F | OG 画像・画面写真 | アプリ名を Stem Splitter にして撮り直した |
+
 ## 今回（2026-11-28、モデルが保存済みのときの文言を外す）特に見てほしいところ
 
 モデルが端末に保存済みのときは「AI モデルはこの端末に保存済みです。ダウンロードは不要です。」を出さず、案内の行ごと隠すようにした（Karaoke Trainer と同じ）。

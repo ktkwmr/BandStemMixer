@@ -12,7 +12,7 @@ export default {
     heading: "How AI music separation works, and why it is not perfect",
     nav: "How AI separation works",
     description:
-      "How an AI model like Demucs splits a mixed song into vocals, drums, bass, and other: what it learns, why sounds leak between parts, why guitar and keys stay together, how Band Stem Mixer runs it in your browser, and how it changes the key.",
+      "How an AI model like Demucs splits a mixed song into vocals, drums, bass, and other: what it learns, why sounds leak between parts, why guitar and keys stay together, how Stem Splitter runs it in your browser, and how it changes the key.",
     body: () => `
 <p class="lead">Once a song is mixed, the instruments are added together into one waveform (two, in stereo). There is no switch that takes them apart again. AI separation works by <b>estimating</b> what each instrument must have sounded like — very well, but not perfectly. Knowing how helps you get the most out of it.</p>
 
@@ -34,18 +34,18 @@ export default {
 <p>Because the model learned from examples, it does best on music like what it was trained on — mainly pop and rock with a typical band setup — and can be less sure with unusual instruments or sounds.</p>
 
 <h2 id="demucs">The model: Demucs (htdemucs)</h2>
-<p>Band Stem Mixer uses <b>Demucs</b>, a music separation model published by Meta AI researchers, in its <b>Hybrid Transformer</b> version (<code>htdemucs</code>, Rouard, Massa, and Défossez, ICASSP 2023):</p>
+<p>Stem Splitter uses <b>Demucs</b>, a music separation model published by Meta AI researchers, in its <b>Hybrid Transformer</b> version (<code>htdemucs</code>, Rouard, Massa, and Défossez, ICASSP 2023):</p>
 <ul>
   <li><b>Hybrid</b> – It looks at the sound in two ways at once: as a waveform (how the signal moves over time) and as a spectrogram (which frequencies are present at each moment). Each view is better at some sounds: sharp drum hits are clear in the waveform, held notes in the spectrogram.</li>
   <li><b>Transformer</b> – In its middle, a Transformer (the type of neural network used in many recent AI models) relates every moment of the section to every other, and the two views to each other.</li>
   <li><b>Training data</b> – According to the Demucs documentation, it was trained on the MUSDB HQ dataset plus 800 extra songs.</li>
   <li><b>Accuracy</b> – The documentation reports a signal-to-distortion ratio (SDR) of 9.00 dB on the MUSDB HQ test set. SDR measures how close the separated parts are to the real stems; it is a standard way to compare models, not a measure of how good it sounds to you.</li>
 </ul>
-<p>The trained model (its “weights”) is provided by Meta <b>for scientific purposes only</b> and is not covered by the MIT license of the Demucs code. This is why Band Stem Mixer is non-commercial, with no ads.</p>
+<p>The trained model (its “weights”) is provided by Meta <b>for scientific purposes only</b> and is not covered by the MIT license of the Demucs code. This is why Stem Splitter is non-commercial, with no ads.</p>
 
 <h2 id="parts">Why four parts, and why guitar and keys stay together</h2>
 <p>The four parts — vocals, drums, bass, and other — come from the datasets the model was trained on, which provide stems in those four groups. “Other” is everything else: guitars, keys, synths, strings, horns. The model never learned to tell those apart, so they come out together.</p>
-<p>Demucs also has an experimental six-part version that adds guitar and piano. Its own documentation says guitar quality seems okay but piano has a lot of bleeding and artifacts, and it needs more memory; it ran out of memory in a browser during our tests, so Band Stem Mixer uses the four-part model.</p>
+<p>Demucs also has an experimental six-part version that adds guitar and piano. Its own documentation says guitar quality seems okay but piano has a lot of bleeding and artifacts, and it needs more memory; it ran out of memory in a browser during our tests, so Stem Splitter uses the four-part model.</p>
 
 <h2 id="leak">Why sounds leak between parts</h2>
 <p>The model's output is its best estimate, so some sounds end up in the wrong part, or in two parts at once (called <b>bleeding</b>):</p>
@@ -58,7 +58,7 @@ export default {
 <p>For practice — muting your part or hearing a line clearly — this is rarely a problem. For tips, see <a href="../better-results/">how to get better separation</a>.</p>
 
 <h2 id="browser">How it runs in your browser</h2>
-<p>Usually a model like this runs on a server. Band Stem Mixer runs it on your own device, so your song is never uploaded:</p>
+<p>Usually a model like this runs on a server. Stem Splitter runs it on your own device, so your song is never uploaded:</p>
 <ul>
   <li>The browser downloads the model (about ${MODEL_MB} MB, converted to the ONNX format) once and keeps it.</li>
   <li><b>ONNX Runtime Web</b> runs the model, on the graphics chip (GPU) through WebGPU when the browser supports it, otherwise on the processor (CPU).</li>
@@ -99,18 +99,18 @@ export default {
 <p>例から学んでいるので、学習した音楽に近いもの（主にポップス・ロックの一般的なバンド編成）ほどうまく分けられ、珍しい楽器や音は苦手なことがあります。</p>
 
 <h2 id="demucs">使っているモデル：Demucs（htdemucs）</h2>
-<p>Band Stem Mixer は、Meta の研究者が公開した音源分離モデル <b>Demucs</b> の <b>Hybrid Transformer</b> 版（<code>htdemucs</code>。Rouard、Massa、Défossez、ICASSP 2023）を使っています。</p>
+<p>Stem Splitter は、Meta の研究者が公開した音源分離モデル <b>Demucs</b> の <b>Hybrid Transformer</b> 版（<code>htdemucs</code>。Rouard、Massa、Défossez、ICASSP 2023）を使っています。</p>
 <ul>
   <li><b>ハイブリッド</b> – 音を 2 つの見方で同時に扱います。波形（信号が時間とともにどう動くか）と、スペクトログラム（各瞬間にどの周波数があるか）です。ドラムの鋭い音は波形で、伸ばした音はスペクトログラムで捉えやすく、それぞれ得意な音が違います。</li>
   <li><b>Transformer</b> – 中心部には Transformer（最近の多くの AI で使われるニューラルネットワークの一種）があり、区間の中のあらゆる時点どうし、また 2 つの見方どうしを関連づけます。</li>
   <li><b>学習データ</b> – Demucs の説明によると、MUSDB HQ データセットと、それとは別の 800 曲で学習しています。</li>
   <li><b>精度</b> – 説明では、MUSDB HQ のテスト用の曲で SDR（信号対歪み比）9.00 dB とされています。SDR は分離したパートが本物のステムにどれだけ近いかを測る指標で、モデルどうしを比べるための標準的な数字です。聞いたときの良さを表すものではありません。</li>
 </ul>
-<p>学習済みのモデル（重み）は、Meta が<b>科学研究目的に限って</b>提供しているもので、Demucs のコードの MIT ライセンスの対象外です。このため Band Stem Mixer は広告を付けず、非営利で運営しています。</p>
+<p>学習済みのモデル（重み）は、Meta が<b>科学研究目的に限って</b>提供しているもので、Demucs のコードの MIT ライセンスの対象外です。このため Stem Splitter は広告を付けず、非営利で運営しています。</p>
 
 <h2 id="parts">4 パートである理由と、ギターと鍵盤が分かれない理由</h2>
 <p>ボーカル・ドラム・ベース・その他の 4 つは、モデルが学習したデータセットのステムの分け方から来ています。「その他」はギター・鍵盤・シンセ・ストリングス・管楽器など残りすべてで、モデルはこれらを区別することを学んでいないので、まとめて出てきます。</p>
-<p>Demucs にはギターとピアノを足した 6 パートの試験的な版もありますが、Demucs 自身の説明でも、ギターはまずまずの品質に見える一方、ピアノは音の混ざりやノイズが多いとされています。メモリも多く必要で、私たちのテストではブラウザでメモリが足りなくなったため、Band Stem Mixer では 4 パートのモデルを使っています。</p>
+<p>Demucs にはギターとピアノを足した 6 パートの試験的な版もありますが、Demucs 自身の説明でも、ギターはまずまずの品質に見える一方、ピアノは音の混ざりやノイズが多いとされています。メモリも多く必要で、私たちのテストではブラウザでメモリが足りなくなったため、Stem Splitter では 4 パートのモデルを使っています。</p>
 
 <h2 id="leak">パートの間で音が混ざる理由</h2>
 <p>モデルの出力はあくまで推定なので、一部の音が違うパートに入ったり、2 つのパートに分かれて入ったりします（<b>かぶり</b>、ブリードと呼びます）。</p>
@@ -123,7 +123,7 @@ export default {
 <p>自分のパートを消す、フレーズを聞き取るといった練習では、ほとんど問題になりません。コツは<a href="../better-results/">うまく分離するコツ</a>にまとめています。</p>
 
 <h2 id="browser">ブラウザの中で動かす仕組み</h2>
-<p>このようなモデルは、ふつうはサーバーで動かします。Band Stem Mixer は自分の端末の中で動かすので、曲をアップロードしません。</p>
+<p>このようなモデルは、ふつうはサーバーで動かします。Stem Splitter は自分の端末の中で動かすので、曲をアップロードしません。</p>
 <ul>
   <li>ブラウザがモデル（ONNX 形式に変換したもの、約 ${MODEL_MB} MB）を 1 回だけダウンロードして保存します。</li>
   <li><b>ONNX Runtime Web</b> がモデルを動かします。ブラウザが WebGPU に対応していればグラフィックス（GPU）で、そうでなければプロセッサ（CPU）で処理します。</li>
