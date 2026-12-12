@@ -7,14 +7,14 @@
   <meta name="theme-color" content="#ffffff" />
   <link rel="icon" type="image/svg+xml" href="/bandstemmixer/icons/icon.svg" />
   <link rel="apple-touch-icon" href="/bandstemmixer/icons/apple-touch-icon.png" />
-  <title>AI 音源分離の仕組み（Demucs）と、完璧に分かれない理由 | Band Stem Mixer</title>
+  <title>AI 音源分離の仕組み（Demucs）と、完璧に分かれない理由 | Stem Splitter</title>
   <meta name="description" content="Demucs などの AI がミックスされた曲をボーカル・ドラム・ベース・その他に分ける仕組み。何を学習しているか、なぜパートの間で音が混ざるか、なぜギターと鍵盤が分かれないか、ブラウザでどう動かしているか。キー変更の仕組みも。" />
   <link rel="canonical" href="https://ktkwmr.com/bandstemmixer/ja/how-it-works/" />
   <link rel="alternate" hreflang="en" href="https://ktkwmr.com/bandstemmixer/how-it-works/" />
   <link rel="alternate" hreflang="ja" href="https://ktkwmr.com/bandstemmixer/ja/how-it-works/" />
   <link rel="alternate" hreflang="x-default" href="https://ktkwmr.com/bandstemmixer/how-it-works/" />
   <meta property="og:type" content="article" />
-  <meta property="og:site_name" content="Band Stem Mixer" />
+  <meta property="og:site_name" content="Stem Splitter" />
   <meta property="og:title" content="AI 音源分離の仕組み（Demucs）と、完璧に分かれない理由" />
   <meta property="og:description" content="Demucs などの AI がミックスされた曲をボーカル・ドラム・ベース・その他に分ける仕組み。何を学習しているか、なぜパートの間で音が混ざるか、なぜギターと鍵盤が分かれないか、ブラウザでどう動かしているか。キー変更の仕組みも。" />
   <meta property="og:locale" content="ja_JP" />
@@ -46,7 +46,7 @@
     "image": "https://ktkwmr.com/bandstemmixer/og-image.png",
     "isPartOf": {
       "@type": "WebSite",
-      "name": "Band Stem Mixer",
+      "name": "Stem Splitter",
       "url": "https://ktkwmr.com/bandstemmixer/ja/"
     }
   }
@@ -174,7 +174,7 @@
 <body>
   <header class="site-head">
     <div class="inner">
-      <a class="brand" href="/bandstemmixer/ja/"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7"/><g stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none"><path d="M4.5 11.5v5M7.5 8.5v11"/><path d="M10.5 14C14 14 14.5 6.5 18.5 6.5H20M10.5 14C14 14 14.5 11.5 18.5 11.5H20M10.5 14C14 14 14.5 16.5 18.5 16.5H20M10.5 14C14 14 14.5 21.5 18.5 21.5H20"/></g><g fill="#fff"><circle cx="22.5" cy="6.5" r="2"/><circle cx="22.5" cy="11.5" r="2"/><circle cx="22.5" cy="16.5" r="2"/><circle cx="22.5" cy="21.5" r="2"/></g></svg><span>Band Stem Mixer</span></a>
+      <a class="brand" href="/bandstemmixer/ja/"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7"/><g stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none"><path d="M4.5 11.5v5M7.5 8.5v11"/><path d="M10.5 14C14 14 14.5 6.5 18.5 6.5H20M10.5 14C14 14 14.5 11.5 18.5 11.5H20M10.5 14C14 14 14.5 16.5 18.5 16.5H20M10.5 14C14 14 14.5 21.5 18.5 21.5H20"/></g><g fill="#fff"><circle cx="22.5" cy="6.5" r="2"/><circle cx="22.5" cy="11.5" r="2"/><circle cx="22.5" cy="16.5" r="2"/><circle cx="22.5" cy="21.5" r="2"/></g></svg><span>Stem Splitter</span></a>
       <nav class="head-links" aria-label="サイト">
         <a class="lang" href="/bandstemmixer/how-it-works/" hreflang="en" lang="en">English</a>
         <a class="btn" href="/bandstemmixer/ja/">アプリを開く</a>
@@ -204,18 +204,18 @@
 <p>例から学んでいるので、学習した音楽に近いもの（主にポップス・ロックの一般的なバンド編成）ほどうまく分けられ、珍しい楽器や音は苦手なことがあります。</p>
 
 <h2 id="demucs">使っているモデル：Demucs（htdemucs）</h2>
-<p>Band Stem Mixer は、Meta の研究者が公開した音源分離モデル <b>Demucs</b> の <b>Hybrid Transformer</b> 版（<code>htdemucs</code>。Rouard、Massa、Défossez、ICASSP 2023）を使っています。</p>
+<p>Stem Splitter は、Meta の研究者が公開した音源分離モデル <b>Demucs</b> の <b>Hybrid Transformer</b> 版（<code>htdemucs</code>。Rouard、Massa、Défossez、ICASSP 2023）を使っています。</p>
 <ul>
   <li><b>ハイブリッド</b> – 音を 2 つの見方で同時に扱います。波形（信号が時間とともにどう動くか）と、スペクトログラム（各瞬間にどの周波数があるか）です。ドラムの鋭い音は波形で、伸ばした音はスペクトログラムで捉えやすく、それぞれ得意な音が違います。</li>
   <li><b>Transformer</b> – 中心部には Transformer（最近の多くの AI で使われるニューラルネットワークの一種）があり、区間の中のあらゆる時点どうし、また 2 つの見方どうしを関連づけます。</li>
   <li><b>学習データ</b> – Demucs の説明によると、MUSDB HQ データセットと、それとは別の 800 曲で学習しています。</li>
   <li><b>精度</b> – 説明では、MUSDB HQ のテスト用の曲で SDR（信号対歪み比）9.00 dB とされています。SDR は分離したパートが本物のステムにどれだけ近いかを測る指標で、モデルどうしを比べるための標準的な数字です。聞いたときの良さを表すものではありません。</li>
 </ul>
-<p>学習済みのモデル（重み）は、Meta が<b>科学研究目的に限って</b>提供しているもので、Demucs のコードの MIT ライセンスの対象外です。このため Band Stem Mixer は広告を付けず、非営利で運営しています。</p>
+<p>学習済みのモデル（重み）は、Meta が<b>科学研究目的に限って</b>提供しているもので、Demucs のコードの MIT ライセンスの対象外です。このため Stem Splitter は広告を付けず、非営利で運営しています。</p>
 
 <h2 id="parts">4 パートである理由と、ギターと鍵盤が分かれない理由</h2>
 <p>ボーカル・ドラム・ベース・その他の 4 つは、モデルが学習したデータセットのステムの分け方から来ています。「その他」はギター・鍵盤・シンセ・ストリングス・管楽器など残りすべてで、モデルはこれらを区別することを学んでいないので、まとめて出てきます。</p>
-<p>Demucs にはギターとピアノを足した 6 パートの試験的な版もありますが、Demucs 自身の説明でも、ギターはまずまずの品質に見える一方、ピアノは音の混ざりやノイズが多いとされています。メモリも多く必要で、私たちのテストではブラウザでメモリが足りなくなったため、Band Stem Mixer では 4 パートのモデルを使っています。</p>
+<p>Demucs にはギターとピアノを足した 6 パートの試験的な版もありますが、Demucs 自身の説明でも、ギターはまずまずの品質に見える一方、ピアノは音の混ざりやノイズが多いとされています。メモリも多く必要で、私たちのテストではブラウザでメモリが足りなくなったため、Stem Splitter では 4 パートのモデルを使っています。</p>
 
 <h2 id="leak">パートの間で音が混ざる理由</h2>
 <p>モデルの出力はあくまで推定なので、一部の音が違うパートに入ったり、2 つのパートに分かれて入ったりします（<b>かぶり</b>、ブリードと呼びます）。</p>
@@ -228,7 +228,7 @@
 <p>自分のパートを消す、フレーズを聞き取るといった練習では、ほとんど問題になりません。コツは<a href="../better-results/">うまく分離するコツ</a>にまとめています。</p>
 
 <h2 id="browser">ブラウザの中で動かす仕組み</h2>
-<p>このようなモデルは、ふつうはサーバーで動かします。Band Stem Mixer は自分の端末の中で動かすので、曲をアップロードしません。</p>
+<p>このようなモデルは、ふつうはサーバーで動かします。Stem Splitter は自分の端末の中で動かすので、曲をアップロードしません。</p>
 <ul>
   <li>ブラウザがモデル（ONNX 形式に変換したもの、約 172 MB）を 1 回だけダウンロードして保存します。</li>
   <li><b>ONNX Runtime Web</b> がモデルを動かします。ブラウザが WebGPU に対応していればグラフィックス（GPU）で、そうでなければプロセッサ（CPU）で処理します。</li>
@@ -242,8 +242,8 @@
 <p>コードの推定と、ボーカルからハモリを作る機能は、別のアプリ <a href="/vocalharmonymaker/ja/">Vocal Harmony Maker</a> に移りました。</p>
     </article>
     <aside class="cta">
-      <h2>曲をパートに分離してバンド練習に</h2>
-      <p>ボーカル・ドラム・ベース・その他を AI でブラウザの中で分離し、パートごとにミュート・ソロできます。無料・アップロードなし・登録不要。</p>
+      <h2>曲をパートに分離して、一緒に弾く</h2>
+      <p>ボーカル・ドラム・ベース・その他を AI でブラウザの中で分離し、自分のパートを消して一緒に弾いたり、ソロにして耳コピしたりできます。無料・アップロードなし・登録不要。</p>
       <a class="btn" href="/bandstemmixer/ja/">アプリを開く</a>
     </aside>
   </main>
@@ -262,7 +262,7 @@
         </ul>
       </nav>
       <p class="meta">
-        <span>Band Stem Mixer · © 2026 ktkwmr</span>
+        <span>Stem Splitter · © 2026 ktkwmr</span>
         <a href="/bandstemmixer/ja/about/">運営者情報</a>
         <a href="/bandstemmixer/ja/privacy/">プライバシーポリシー</a>
         <a href="#" class="cookie-settings">Cookie の設定</a>

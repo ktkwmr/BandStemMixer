@@ -23,9 +23,9 @@ const UI = {
     openApp: "Open the app",
     other: { lang: "ja", label: "日本語" },
     guides: "Guides",
-    cta: "Split a song into parts and practice with your band",
-    ctaBody: "Separate vocals, drums, bass, and other with AI in your browser, then mute or solo each part. Free, no upload, no sign-up.",
-    footer: "Band Stem Mixer · © 2026 ktkwmr",
+    cta: "Split a song into parts and play along",
+    ctaBody: "Separate vocals, drums, bass, and other with AI in your browser, then mute your part to play along or solo a part to learn it. Free, no upload, no sign-up.",
+    footer: "Stem Splitter · © 2026 ktkwmr",
     source: "Source code on GitHub",
     cookies: "Cookie settings",
     feedback: "Feedback",
@@ -37,9 +37,9 @@ const UI = {
     openApp: "アプリを開く",
     other: { lang: "en", label: "English" },
     guides: "ガイド",
-    cta: "曲をパートに分離してバンド練習に",
-    ctaBody: "ボーカル・ドラム・ベース・その他を AI でブラウザの中で分離し、パートごとにミュート・ソロできます。無料・アップロードなし・登録不要。",
-    footer: "Band Stem Mixer · © 2026 ktkwmr",
+    cta: "曲をパートに分離して、一緒に弾く",
+    ctaBody: "ボーカル・ドラム・ベース・その他を AI でブラウザの中で分離し、自分のパートを消して一緒に弾いたり、ソロにして耳コピしたりできます。無料・アップロードなし・登録不要。",
+    footer: "Stem Splitter · © 2026 ktkwmr",
     source: "GitHub のソースコード",
     cookies: "Cookie の設定",
     feedback: "ご意見・ご質問",
@@ -175,7 +175,7 @@ export function renderPage({ lang, page, pages, infoPages = [], body, jsonLd }) 
   const url = ORIGIN + pagePath(lang, page.slug);
   const enUrl = ORIGIN + pagePath("en", page.slug);
   const jaUrl = ORIGIN + pagePath("ja", page.slug);
-  const fullTitle = `${t.title} | Band Stem Mixer`;
+  const fullTitle = `${t.title} | Stem Splitter`;
 
   const nav = pages
     .map((p) => {
@@ -200,7 +200,7 @@ export function renderPage({ lang, page, pages, infoPages = [], body, jsonLd }) 
   <link rel="alternate" hreflang="ja" href="${jaUrl}" />
   <link rel="alternate" hreflang="x-default" href="${enUrl}" />
   <meta property="og:type" content="${page.info ? "website" : "article"}" />
-  <meta property="og:site_name" content="Band Stem Mixer" />
+  <meta property="og:site_name" content="Stem Splitter" />
   <meta property="og:title" content="${escapeHtml(t.title)}" />
   <meta property="og:description" content="${escapeHtml(t.description)}" />
   <meta property="og:locale" content="${ui.locale}" />
@@ -222,7 +222,7 @@ ${JSON.stringify(jsonLd, null, 2).replace(/</g, "\\u003c").replace(/^/gm, "  ")}
 <body>
   <header class="site-head">
     <div class="inner">
-      <a class="brand" href="${APP_PATH[lang]}">${MARK}<span>Band Stem Mixer</span></a>
+      <a class="brand" href="${APP_PATH[lang]}">${MARK}<span>Stem Splitter</span></a>
       <nav class="head-links" aria-label="${lang === "ja" ? "サイト" : "Site"}">
         <a class="lang" href="${pagePath(otherLang, page.slug)}" hreflang="${otherLang}" lang="${otherLang}">${ui.other.label}</a>
         <a class="btn" href="${APP_PATH[lang]}">${ui.openApp}</a>

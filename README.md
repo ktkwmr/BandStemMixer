@@ -1,8 +1,8 @@
-# Band Stem Mixer
+# Stem Splitter (formerly Band Stem Mixer)
 
-Split a band song into 4 parts with AI — vocals, drums, bass, and other (guitar, keys…) — right in your browser, then mute, solo, and mix them to practice along with your band. Save each part, or your own mix, as an MP3 file. The song is never uploaded.
+Split a song into 4 parts with AI — vocals, drums, bass, and other (guitar, keys…) — right in your browser, then mute, solo, and mix them to play along on your instrument or learn a part by ear. Save each part, or your own mix, as an MP3 file. The song is never uploaded.
 
-バンドの曲を AI でボーカル・ドラム・ベース・その他（ギター・鍵盤など）の 4 つのパートに分離し、パートごとにミュート・ソロ・音量を変えて練習できる Web アプリです。各パートと自分で作ったミックスは MP3 で保存できます。分離はブラウザの中で行い、曲はアップロードしません。
+曲を AI でボーカル・ドラム・ベース・その他（ギター・鍵盤など）の 4 つのパートに分離し、パートごとにミュート・ソロ・音量を変えて楽器の練習に使える Web アプリです。各パートと自分で作ったミックスは MP3 で保存できます。分離はブラウザの中で行い、曲はアップロードしません。
 
 **▶ https://ktkwmr.com/bandstemmixer/** (日本語: https://ktkwmr.com/bandstemmixer/ja/)
 

@@ -3,7 +3,7 @@
 import { MODEL_MB, MAX_MIN, MAX_MIN_LOW_MEM, KBPS } from "./app.mjs";
 
 const EN = [
-  { q: "Is Band Stem Mixer free?", a: "Yes. It is free, with no sign-up, no account, and no ads." },
+  { q: "Is Stem Splitter free?", a: "Yes. It is free, with no sign-up, no account, and no ads." },
   {
     q: "Is my song uploaded?",
     a: 'No. The song is read, separated, and played only in your browser. Nothing about it is sent anywhere. See the <a href="../privacy/">privacy policy</a>.',
@@ -128,11 +128,11 @@ export default {
   slug: "faq",
   faq: true,
   en: {
-    title: "Band Stem Mixer FAQ",
+    title: "Stem Splitter FAQ",
     heading: "Frequently asked questions",
     nav: "FAQ",
     description:
-      "Answers to common questions about Band Stem Mixer: privacy, which parts it separates, supported files, how long it takes, the AI model download, iPhone, leftover sounds, key change, and saving MP3 files.",
+      "Answers to common questions about Stem Splitter: privacy, which parts it separates, supported files, how long it takes, the AI model download, iPhone, leftover sounds, key change, and saving MP3 files.",
     faq: EN,
     body: () => `<p class="lead">Short answers to common questions. For step-by-step instructions, see the <a href="../guide/">guide</a>.</p>\n${list(EN)}`,
   },
@@ -141,7 +141,7 @@ export default {
     heading: "よくある質問",
     nav: "よくある質問",
     description:
-      "Band Stem Mixer についてのよくある質問。プライバシー、分離するパート、開けるファイル、かかる時間、AI モデルのダウンロード、iPhone、残る音、キーの変更、MP3 の保存。",
+      "Stem Splitter についてのよくある質問。プライバシー、分離するパート、開けるファイル、かかる時間、AI モデルのダウンロード、iPhone、残る音、キーの変更、MP3 の保存。",
     faq: JA,
     body: () => `<p class="lead">よくある質問への短い回答です。詳しい手順は<a href="../guide/">使い方ガイド</a>をご覧ください。</p>\n${list(JA)}`,
   },

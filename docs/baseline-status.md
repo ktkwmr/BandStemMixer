@@ -1,4 +1,4 @@
-# ベースラインの実施状況（Band Stem Mixer）
+# ベースラインの実施状況（Stem Splitter）
 
 基準: WEBAPP_BASELINE.md（最終更新 2026-10-29 版、12-14 まで）
 状態: ✅ 実装済み / ⚠️ 一部 / ❌ 未実装 / 👤 待ち（人間の作業） / — 対象外
@@ -8,7 +8,7 @@
 
 | 変数 | 値 |
 |---|---|
-| アプリ名 | Band Stem Mixer |
+| アプリ名 | Stem Splitter |
 | スラッグ | `bandstemmixer` |
 | ドメイン | `ktkwmr.com`（§0 の A: 別 Worker + Route `ktkwmr.com/bandstemmixer*`） |
 | リポジトリ | `ktkwmr/BandStemMixer`（公開） |
