@@ -1,5 +1,7 @@
 # Stem Splitter（旧名 Band Stem Mixer）
 
+> **公開終了（2026-12-26）/ Taken down.** 分離に使う htdemucs の学習済みの重みは研究目的に限って提供されており、広告のある ktkwmr.com には置けないため、公開を終了しました。デプロイされるのは `retired/` だけです（お知らせ・転送・Service Worker の削除）。アプリのコードは `public/` に残しています。再公開するときは、商用利用できる重みのモデルに替えてから `wrangler.jsonc` を戻します。
+
 バンドの曲を AI（Demucs htdemucs、ONNX Runtime Web、STFT は dsp.js で demucs-web と同じ計算）でブラウザの中で 4 パート（ボーカル・ドラム・ベース・その他）に分離し、ミュート・ソロ・フェーダーでミックスして練習できる Web アプリ。ドラム以外のキーを ±12 半音変えられる（コードの推定とハモリは Vocal Harmony Maker に移した）。各パートとミックスは MP3 で保存できる。公開 URL: https://ktkwmr.com/bandstemmixer/ （日本語: /bandstemmixer/ja/）
 構成・開発・デプロイの詳細は README.md を参照。
 
