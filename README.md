@@ -1,5 +1,7 @@
 # Stem Splitter (formerly Band Stem Mixer)
 
+> **公開終了（2026-12-26）/ Taken down.** 分離に使う htdemucs の学習済みの重みは研究目的に限って提供されており、広告のある ktkwmr.com には置けないため、公開を終了しました。デプロイされるのは `retired/` だけです（お知らせ・転送・Service Worker の削除）。アプリのコードは `public/` に残しています。再公開するときは、商用利用できる重みのモデルに替えてから `wrangler.jsonc` を戻します。
+
 Split a song into 4 parts with AI — vocals, drums, bass, and other (guitar, keys…) — right in your browser, then mute, solo, and mix them to play along on your instrument or learn a part by ear. Save each part, or your own mix, as an MP3 file. The song is never uploaded.
 
 曲を AI でボーカル・ドラム・ベース・その他（ギター・鍵盤など）の 4 つのパートに分離し、パートごとにミュート・ソロ・音量を変えて楽器の練習に使える Web アプリです。各パートと自分で作ったミックスは MP3 で保存できます。分離はブラウザの中で行い、曲はアップロードしません。

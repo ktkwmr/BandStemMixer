@@ -2,8 +2,9 @@
   "name": "bandstemmixer",
   "compatibility_date": "2026-10-01",
   "observability": { "enabled": true },
-  // Regenerates ja/index.html, the info pages, and sitemap.xml before deploy / dev
-  "build": { "command": "node scripts/build-ja.mjs && node scripts/build-pages.mjs" },
+  // Taken down on 2026-12-26: only retired/ is deployed (a notice, redirects, and a Service Worker that removes itself).
+  // To bring the app back, set assets.directory to "./public" and restore this line:
+  // "build": { "command": "node scripts/build-ja.mjs && node scripts/build-pages.mjs" },
   // Required by `wrangler preview`, which Workers Builds runs for non-production branches
   "previews": {},
   // One of several apps on ktkwmr.com: this Worker only serves /bandstemmixer/*.
@@ -13,8 +14,8 @@
   // workers_dev: false also turns off preview URLs; keep them on so each PR gets a URL to review
   "preview_urls": true,
   "assets": {
-    "directory": "./public",
-    // Unknown URLs under /bandstemmixer/ get public/404.html with status 404
+    "directory": "./retired",
+    // Unknown URLs under /bandstemmixer/ get retired/404.html with status 404
     "not_found_handling": "404-page"
   }
 }
